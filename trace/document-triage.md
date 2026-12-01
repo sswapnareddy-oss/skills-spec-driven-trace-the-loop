@@ -2,7 +2,7 @@
 
 Follow one behavior from intent to evidence. Keep the headings and the labels in the first column: Mona reads them
 to check your work.
-
+## Trace 1
 | Link | What you found |
 | --- | --- |
 | Intent | Brief prompt: "Classify each document with a confidence score; auto-route confident ones, send the rest to people." |
